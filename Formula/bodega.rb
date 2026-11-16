@@ -23,28 +23,28 @@
 class Bodega < Formula
   desc "Local-first AI coding agent (TUI + headless) with bundled backend"
   homepage "https://github.com/Mayimbe07/Bodegaone-CLI"
-  version "0.2.26"
+  version "0.2.27"
   license :cannot_represent # Business Source License (BSL), converts to open after a distribution period; free to download and use, one-time commercial license at bodegaone.ai — see LICENSE
 
   on_macos do
     on_arm do
-      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.26/bodega-darwin-arm64.tar.gz"
-      sha256 "8ccfb113f9acb6f6a327aadc6d26fd81b8cad9bba439174e1399c0525ebdb669"
+      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.27/bodega-darwin-arm64.tar.gz"
+      sha256 "d4a652caa006362d1c35c090e6797222d6097509d9c081b2a7d3671a1e51fc3a"
     end
     on_intel do
-      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.26/bodega-darwin-amd64.tar.gz"
-      sha256 "076e76137d1016c5947d8c287e10be7aae79c0491a866f5f61c0d0dfb632718c"
+      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.27/bodega-darwin-amd64.tar.gz"
+      sha256 "667ecf6b48c4db06cd609f503374258321efdb637b1a791a0c4cfd7937de1a36"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.26/bodega-linux-arm64.tar.gz"
-      sha256 "6e044cb9f8545dd6a39fec4dd216fd73fe0cb905c3afaa8ca8ce092ed841ae6b"
+      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.27/bodega-linux-arm64.tar.gz"
+      sha256 "068e983dd849ecd1710edb1c4159e10a3ad4ef1e361d76dd6c7e2fed8cc8a741"
     end
     on_intel do
-      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.26/bodega-linux-amd64.tar.gz"
-      sha256 "f5a705d0f8ab7b1f0a1702a5967d3456b7a1f707b87756fff6263f699d3cd0da"
+      url "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.27/bodega-linux-amd64.tar.gz"
+      sha256 "24abe7c7a5f0bd3e33336240ac3b95027cd06a2fda277db7e037df8464f76a83"
     end
   end
 
